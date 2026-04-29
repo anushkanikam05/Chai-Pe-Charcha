@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Pe Charcha ☕ | Kadak Conversations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <audio id="bg-music" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="pour-sound">
+            <source src="https://assets.mixkit.co/active_storage/sfx/701/701-preview.mp3" type="audio/mpeg">
+        </audio>
+
+        <header>
+            <h1>Chai Pe Charcha ☕</h1>
+            <div class="category-tabs">
+                <button class="tab active" data-cat="funny">😂 Funny</button>
+                <button class="tab" data-cat="daily">💭 Daily</button>
+                <button class="tab" data-cat="imagine">👽 Imagine</button>
+            </div>
+        </header>
+
+        <main id="reel-area">
+            <div id="chat-window">
+                <div class="welcome-msg">Tap "New Charcha" to start the tapri vibes!</div>
+                <div id="typing-indicator" class="hidden">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+            </div>
+        </main>
+
+        <section class="controls">
+            <div class="status-bar" id="topic-display">Ready for some Kadak talk?</div>
+            <div class="button-grid">
+                <button id="btn-generate" class="btn-primary">🎲 New Charcha</button>
+                <button id="btn-masala" class="btn-secondary">🌶️ Masala Mode</button>
+                <button id="btn-download" class="btn-secondary">🎬 Download Reel</button>
+            </div>
+            <div class="toggles">
+                <label>🔊 Voice: <input type="checkbox" id="voice-toggle"></label>
+                <label id="music-label">🎵 Music: <span>OFF</span></label>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
